@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahmoud Karam</title>
+<meta name="description" content="Mahmoud Karam — contact card"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<style>
+:root{color-scheme:dark;--navy:#14233F;--navy2:#1C2F55;--gold:#F4B223;--cream:#F6F1E7;--muted:#AEB6C6}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%}
+body{background:var(--navy);color:var(--cream);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;position:relative}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.bg{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.bg .s{position:absolute;width:140vmax;height:9vmin;background:var(--gold);transform:rotate(45deg);transform-origin:left top}
+.bg .s1{left:-62vmax;top:62vh}.bg .s2{left:-55vmax;top:66vh;height:5vmin;opacity:.55}
+.bg .big{position:absolute;right:-18vmin;top:-10vmin;width:80vmin;opacity:.06}
+main{position:relative;z-index:1;max-width:460px;margin:0 auto;padding:56px 20px 40px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.mk{width:132px;height:auto;margin-bottom:26px}
+h1{font:700 clamp(30px,8vw,40px)/1.05 Saira,sans-serif;letter-spacing:.04em;margin:0;text-transform:uppercase}
+.full{font:500 15px/1.4 Saira,sans-serif;letter-spacing:.14em;color:var(--gold);margin:10px 0 0;text-transform:uppercase}
+.bio{color:var(--muted);margin:18px 0 30px;max-width:32ch}
+.list{width:100%;display:grid;gap:12px}
+.row{display:flex;align-items:center;gap:14px;padding:14px 14px 14px 16px;background:var(--navy2);border-radius:14px;color:var(--cream);text-decoration:none;text-align:left;min-height:64px;border:1px solid transparent;transition:border-color .15s}
+.row:hover,.row:focus-visible{border-color:var(--gold);outline:none}
+.ic{flex:none;width:40px;height:40px;border-radius:10px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:22px}
+.tx{flex:1;display:flex;flex-direction:column}
+.tx b{font:600 15px/1.3 Inter,sans-serif}
+.tx span{font-size:clamp(12px,3.3vw,14px);color:var(--muted);overflow-wrap:anywhere}
+.cp{flex:none;width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:var(--muted);font-size:20px;cursor:pointer}
+.cp:hover,.cp:focus-visible{color:var(--gold);background:rgba(255,255,255,.06);outline:none}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--gold);color:var(--navy);font-weight:600;padding:10px 18px;border-radius:99px;opacity:0;transition:.2s;z-index:5}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.save{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;margin-bottom:14px;border-radius:14px;background:var(--gold);color:var(--navy);font:700 17px Inter,sans-serif;text-decoration:none}.save:focus-visible{outline:3px solid var(--cream);outline-offset:2px}
+footer{margin-top:40px;display:flex;align-items:center;gap:10px;color:var(--muted);font:500 12px Saira,sans-serif;letter-spacing:.2em}
+footer svg{width:28px}
+</style>
+<div class="bg" aria-hidden="true">
+  <div class="s s1"></div><div class="s s2"></div>
+  <svg class="big" viewBox="0 0 547 355"><g fill="#F6F1E7"><polygon points="0,0 14,0 156,142 298,0 315,0 315,87 156.5,245.5 73,162 73,355 0,355"/><polygon points="443,0 547,0 322,225 452,355 350,355 271,276 231,316 231,355 158,355 158,285"/></g></svg>
+</div>
+<main>
+  <svg class="mk" viewBox="0 0 547 355" role="img" aria-label="MK logo"><g fill="#F4B223"><polygon points="0,0 14,0 156,142 298,0 315,0 315,87 156.5,245.5 73,162 73,355 0,355"/><polygon points="443,0 547,0 322,225 452,355 350,355 271,276 231,316 231,355 158,355 158,285"/></g></svg>
+  <h1>Mahmoud Karam</h1>
+  <p class="full">Mahmoud Karam Mahmoud Attia</p>
+  <p class="bio">Building ideas, one project at a time.</p>
+  <a class="save" href="data:text/vcard;charset=utf-8,BEGIN:VCARD%0AVERSION:3.0%0AN:Attia;Mahmoud;Karam Mahmoud;;%0AFN:Mahmoud Karam%0ATEL;TYPE=CELL:+201095901110%0AEMAIL:mk7208329@gmail.com%0AURL:https://www.instagram.com/mahmoud_karam_elshorbagy/%0AEND:VCARD" download="Mahmoud Karam.vcf"><i class="ti ti-user-plus" aria-hidden="true"></i> Save contact</a>
+  <div class="list" id="list"></div>
+  <footer><svg viewBox="0 0 547 355" aria-hidden="true"><g fill="#F4B223"><polygon points="0,0 14,0 156,142 298,0 315,0 315,87 156.5,245.5 73,162 73,355 0,355"/><polygon points="443,0 547,0 322,225 452,355 350,355 271,276 231,316 231,355 158,355 158,285"/></g></svg>MAHMOUD KARAM</footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+{
+  const items = [
+    {icon:"ti-phone", t:"Call", v:"+20 109 590 1110", href:"tel:+201095901110", copy:"+201095901110"},
+    {icon:"ti-brand-whatsapp", t:"WhatsApp", v:"+20 109 590 1110", href:"https://wa.me/201095901110", copy:"+201095901110"},
+    {icon:"ti-mail", t:"Email", v:"mk7208329@gmail.com", href:"mailto:mk7208329@gmail.com", copy:"mk7208329@gmail.com"},
+    {icon:"ti-brand-instagram", t:"Instagram", v:"@mahmoud_karam_elshorbagy", href:"https://www.instagram.com/mahmoud_karam_elshorbagy/", copy:"https://www.instagram.com/mahmoud_karam_elshorbagy/"}
+  ];
+  const list = document.getElementById("list");
+  list.innerHTML = items.map((it,i)=>`
+    <div style="position:relative">
+      <a class="row" href="${it.href}" target="_blank" rel="noopener">
+        <span class="ic"><i class="ti ${it.icon}" aria-hidden="true"></i></span>
+        <span class="tx"><b>${it.t}</b><span>${it.v}</span></span>
+        <span style="width:44px"></span>
+      </a>
+      <button class="cp" data-i="${i}" aria-label="Copy ${it.t}" style="position:absolute;right:10px;top:50%;transform:translateY(-50%)"><i class="ti ti-copy" aria-hidden="true"></i></button>
+    </div>`).join("");
+  const toast = document.getElementById("toast");
+  let tm;
+  const show = m => { toast.textContent = m; toast.classList.add("on"); clearTimeout(tm); tm = setTimeout(()=>toast.classList.remove("on"),1600); };
+  list.addEventListener("click", async e => {
+    const b = e.target.closest(".cp"); if(!b) return;
+    const it = items[+b.dataset.i];
+    try { await navigator.clipboard.writeText(it.copy); show("Copied"); }
+    catch { show(it.copy); }
+  });
+}
+</script>
+</body>
+</html>
